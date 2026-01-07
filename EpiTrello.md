@@ -17,16 +17,16 @@ The app is designed to be **clean, responsive, secure**, and easy to maintain �
 ## 🖼️ App Preview (Screenshots)
 
 - **Landing Page**  
-  ![Landing Page](https://raw.githubusercontent.com/EpiTrello/WhiiteRose/main/images/landing-page.png)
+  ![Landing Page](https://raw.githubusercontent.com/WhiiteRose/EpiTrello/main/images/landing-page.png)
 
 - **Dashboard (Boards list / grid)**  
-  ![Dashboard](https://raw.githubusercontent.com/EpiTrello/WhiiteRose/main/images/dashboard.png)
+  ![Dashboard](https://raw.githubusercontent.com/WhiiteRose/EpiTrello/main/images/dashboard.png)
 
 - **Board (Kanban view)**  
-  ![Board Kanban](https://raw.githubusercontent.com/EpiTrello/WhiiteRose/main/images/board-kanban.png)
+  ![Board Kanban](https://raw.githubusercontent.com/WhiiteRose/EpiTrello/main/images/board-kanban.png)
 
 - **Create Task Dialog**  
-  ![Create Task Dialog](https://raw.githubusercontent.com/EpiTrello/WhiiteRose/main/images/create-task-dialog.png)
+  ![Create Task Dialog](https://raw.githubusercontent.com/WhiiteRose/EpiTrello/main/images/create-task-dialog.png)
 
 ---
 
