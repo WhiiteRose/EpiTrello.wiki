@@ -71,7 +71,7 @@ To run the project locally, you will need:
 
 ## 🗂️ Wiki Pages (Table of Contents)
 
-- 🚀 **Getting Started (Local Setup)**
+- 🚀 **Getting Started**
 - 🧠 **Architecture Overview**
 - 🗃️ [**Database Schema**](Database-Schema)
 - 🛡️ [**RLS Policies & Security**](RLS-Policies-&-Security)
