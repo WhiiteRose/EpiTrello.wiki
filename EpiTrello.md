@@ -17,16 +17,16 @@ The app is designed to be **clean, responsive, secure**, and easy to maintain �
 ## 🖼️ App Preview (Screenshots)
 
 - **Landing Page**  
-  `![Landing Page](images/landing-page.png)`
+  ![Landing Page](images/landing-page.png)
 
 - **Dashboard (Boards list / grid)**  
-  `![Dashboard](images/dashboard.png)`
+  ![Dashboard](images/dashboard.png)
 
 - **Board (Kanban view)**  
-  `![Board Kanban](images/board-kanban.png)`
+  ![Board Kanban](images/board-kanban.png)
 
 - **Create Task Dialog**  
-  `![Create Task](images/create-task-dialog.png)`
+  ![Create Task](images/create-task-dialog.png)
 
 ---
 
