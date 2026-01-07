@@ -1,5 +1,3 @@
-# 🧾 Technology Stack Justification
-
 This page explains **why we chose** our main technologies, with a few quick comparisons.
 
 ---
