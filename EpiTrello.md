@@ -16,8 +16,6 @@ The app is designed to be **clean, responsive, secure**, and easy to maintain âœ
 
 ## ðŸ–¼ï¸ App Preview (Screenshots)
 
-> Add screenshots here to make the wiki more professional.
-
 - **Landing Page**  
   `![Landing Page](images/landing-page.png)`
 
@@ -29,8 +27,6 @@ The app is designed to be **clean, responsive, secure**, and easy to maintain âœ
 
 - **Create Task Dialog**  
   `![Create Task](images/create-task-dialog.png)`
-
-> Tip: In GitHub Wiki, you can upload images directly or store them in a folder like `images/`.
 
 ---
 
