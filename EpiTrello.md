@@ -17,7 +17,7 @@ The app is designed to be **clean, responsive, secure**, and easy to maintain �
 ## 🖼️ App Preview (Screenshots)
 
 - **Landing Page**  
-  ![Landing Page](https://raw.githubusercontent.com/WhiiteRose/EpiTrello/main/images/landing-page.png)
+  ![Landing Page](https://github.com/WhiiteRose/EpiTrello/blob/main/images/landing-page.png?raw=1)
 
 - **Dashboard (Boards list / grid)**  
   ![Dashboard](https://raw.githubusercontent.com/WhiiteRose/EpiTrello/main/images/dashboard.png)
