@@ -17,16 +17,16 @@ The app is designed to be **clean, responsive, secure**, and easy to maintain �
 ## 🖼️ App Preview (Screenshots)
 
 - **Landing Page**  
-  ![Landing Page](images/landing-page.png)
+  ![Landing Page](https://raw.githubusercontent.com/OWNER/REPO/main/images/landing-page.png)
 
 - **Dashboard (Boards list / grid)**  
-  ![Dashboard](images/dashboard.png)
+  ![Dashboard](https://raw.githubusercontent.com/OWNER/REPO/main/images/dashboard.png)
 
 - **Board (Kanban view)**  
-  ![Board Kanban](images/board-kanban.png)
+  ![Board Kanban](https://raw.githubusercontent.com/OWNER/REPO/main/images/board-kanban.png)
 
 - **Create Task Dialog**  
-  ![Create Task](images/create-task-dialog.png)
+  ![Create Task Dialog](https://raw.githubusercontent.com/OWNER/REPO/main/images/create-task-dialog.png)
 
 ---
 
