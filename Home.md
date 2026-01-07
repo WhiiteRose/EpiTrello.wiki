@@ -73,7 +73,7 @@ To run the project locally, you will need:
 
 - 🚀 **Getting Started (Local Setup)**
 - 🧠 **Architecture Overview**
-- 🗃️ **Database Schema**
+- 🗃️ [Database Schema](Database Schema)
 - 🛡️ **RLS Policies & Security**
 - 📘 **Features Guide (User Manual)**
 - 🧪 **Testing (Unit & Integration)**
