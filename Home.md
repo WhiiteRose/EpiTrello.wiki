@@ -73,12 +73,12 @@ To run the project locally, you will need:
 
 - 🚀 **Getting Started (Local Setup)**
 - 🧠 **Architecture Overview**
-- 🗃️ [Database Schema](Database Schema)
-- 🛡️ **RLS Policies & Security**
+- 🗃️ [**Database Schema**](Database-Schema)
+- 🛡️ [**RLS Policies & Security**](RLS-Policies-&-Security)
 - 📘 **Features Guide (User Manual)**
 - 🧪 **Testing (Unit & Integration)**
 - 🔁 **CI/CD Pipeline**
-- 🧾 **Technology Stack Justification**
+- 🧾 [**Technology Stack Justification**](Technology-Stack-Justification)
 - 🧯 **Troubleshooting**
 
 ---
