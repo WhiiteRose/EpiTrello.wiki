@@ -54,7 +54,7 @@ The app is designed to be **clean, responsive, secure**, and easy to maintain �
 - 🗃️ **Database & API:** Supabase (PostgreSQL)
 - 🛡️ **Security:** RLS policies (per-user data isolation)
 
-> 📎 See: **Technology Stack Justification** (coming soon)
+ 📎 See: **Technology Stack Justification**
 
 ---
 
